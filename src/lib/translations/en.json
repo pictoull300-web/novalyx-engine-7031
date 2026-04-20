@@ -1,0 +1,152 @@
+{
+  "header": {
+    "vault": "Vault",
+    "discovery": "Discovery",
+    "pricing": "Pricing",
+    "dashboard": "Dashboard",
+    "signIn": "Sign In",
+    "signUp": "Sign Up"
+  },
+  "hero": {
+    "subtitle": "Presented by",
+    "title": "NOVALYX_PACHELBEL_ENGINE™",
+    "description": "The Surgical Renaissance of the 1706 Masterpiece",
+    "tagline": "60 elite versions. Surgical mastering. Commercial license included.",
+    "cta_vault": "EXPLORE THE VAULT (60 VERSIONS)",
+    "cta_discover": "Discover Free"
+  },
+  "discovery": {
+    "title": "NOVALYX DISCOVERY AREA",
+    "subtitle": "Explore the power of the Pachelbel Engine™ - 10 Master Tracks in free access.",
+    "tracklist": "Tracklist",
+    "openFull": "Open Full Discovery Area",
+    "stats_versions": "60 Elite Versions",
+    "stats_license": "Commercial License Included",
+    "stats_mastery": "Surgical Mastering"
+  },
+  "novalyxTv": {
+    "title": "NOVALYX TV",
+    "subtitle": "Discover the latest productions and tutorials from the Pachelbel Engine™",
+    "label": "Our Productions",
+    "prevVideos": "Previous videos",
+    "nextVideos": "Next videos"
+  },
+  "pricing": {
+    "title": "Choose Your License",
+    "description": "All plans include full access to the Licensing Vault and commercial usage certificates. Cancel anytime.",
+    "basic": "Basic",
+    "basicSubtitle": "Personal Use",
+    "basicCta": "Start Basic",
+    "pro": "Pro",
+    "proSubtitle": "Clinical & Commercial",
+    "proCta": "Go Pro",
+    "proLabel": "Most Popular",
+    "elite": "Elite",
+    "eliteSubtitle": "Agencies & Multi-Sites",
+    "eliteCta": "Go Elite",
+    "perMonth": "/month",
+    "features": {
+      "basic": [
+        "Access to Licensing Vault",
+        "10 track downloads/month",
+        "5 license certificates/month",
+        "Personal usage rights",
+        "Email support"
+      ],
+      "pro": [
+        "Everything in Basic",
+        "50 track downloads/month",
+        "25 license certificates/month",
+        "Commercial usage rights",
+        "Multi-project licensing",
+        "Priority support"
+      ],
+      "elite": [
+        "Everything in Pro",
+        "Unlimited downloads",
+        "Unlimited certificates",
+        "Agency-wide licensing",
+        "White-label rights",
+        "Dedicated account manager",
+        "Custom arrangements on request"
+      ]
+    },
+    "faq": {
+      "q1": "What happens if I cancel?",
+      "a1": "Your license certificates remain valid until the end of your billing period. After that, you keep any downloaded tracks but can no longer generate new certificates.",
+      "q2": "Can I upgrade mid-cycle?",
+      "a2": "Yes — upgrading is prorated. You'll only pay the difference for the remainder of your billing period.",
+      "q3": "What about lifetime licenses?",
+      "a3": "Purchase the 4K Audio Pack on our Shopify store for a one-time payment with a permanent commercial license."
+    },
+    "mondInfini": {
+      "label": "Premium Option",
+      "title": "Looking for Absolute Exclusivity?",
+      "description": "Discover MONDE INFINI: The majestic 4K Ultra-HD premiere.",
+      "cta": "DISCOVER ELITE OFFER ($397)"
+    }
+  },
+  "vault": {
+    "title": "The Vault",
+    "description": "Full access to 50+ high-quality master tracks. Commercial license included.",
+    "locked": "Locked",
+    "unlockRequired": "Subscription required"
+  },
+  "mondeInfini": {
+    "rarity": "✨ Limited Edition - Early Access",
+    "title": "The Future of Sonic Renaissance",
+    "titleBold": "Own the Unprecedented",
+    "tagline": "Masterpiece audio in 4K. Total creative freedom. Limited to 500 worldwide access.",
+    "cta": "Acquire Master Pack",
+    "price": "Acquire Master Pack",
+    "paymentSecure": "Secure payment. Instant access. DRM-free.",
+    "whatYouGet": "What You Get",
+    "benefit1": "4K Master File",
+    "benefit1Desc": "4-minute 4K 60fps MP4 file. Cinema quality. Ready for professional production.",
+    "benefit2": "Commercial License",
+    "benefit2Desc": "Full rights. Use in films, commercials, streaming. No restrictions.",
+    "benefit3": "No Watermark",
+    "benefit3Desc": "Instant access. No platform logos. Complete intellectual property.",
+    "showcase": "Premium Production",
+    "multitrack": "25+ isolated audio tracks for complete remixing",
+    "testimonials": "Recognized by the Best",
+    "testimonial1": "Absolute master quality. This is the new standard.",
+    "testimonial1Author": "Studio La Forge Paris",
+    "testimonial1Role": "Film Production",
+    "testimonial2": "Professional access without compromise. Exactly what we were looking for.",
+    "testimonial2Author": "Agence Sonic Berlin",
+    "testimonial2Role": "Audio Branding",
+    "testimonial3": "Limited edition = rare opportunity for serious creators.",
+    "testimonial3Author": "Collective Monaco",
+    "testimonial3Role": "Music Production",
+    "faq": "Frequently Asked",
+    "faqQ1": "How do I access after purchase?",
+    "faqA1": "Instant access via confirmation email. Direct download of 4K file + all master files in secure ZIP.",
+    "faqQ2": "Can I use this commercially?",
+    "faqA2": "Yes, full commercial license included. Films, commercials, streaming, derivatives - everything is allowed.",
+    "faqQ3": "What are the technical specs?",
+    "faqA3": "4K (3840×2160) @ 60fps, H.264 codec, MP4 file. + 25 audio tracks 32-bit / 192 kHz in WAV.",
+    "faqQ4": "What happens after 500 access?",
+    "faqA4": "Limited edition. After 500 sales, access closes. Your purchase remains personal and never revoked.",
+    "faqQ5": "Is there a trial period?",
+    "faqA5": "No, instant access upon purchase. But you have a 30-day money-back guarantee.",
+    "faqQ6": "What is your refund policy?",
+    "faqA6": "30 days money-back guarantee, no questions asked.",
+    "finalCta": "Limited Access to 500",
+    "finalCtaText": "Join the visionary creators who already own this access. Slots are filling fast.",
+    "footer": "© 2026 Canon Master Series. All rights reserved."
+  },
+  "common": {
+    "download": "Download",
+    "play": "Play",
+    "pause": "Pause",
+    "previous": "Previous",
+    "next": "Next",
+    "buy": "Buy",
+    "subscribe": "Subscribe",
+    "currentPlan": "Current Plan",
+    "license": "License",
+    "commercialUse": "Commercial Use",
+    "masterQuality": "Master Quality"
+  }
+}

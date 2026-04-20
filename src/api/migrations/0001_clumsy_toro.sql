@@ -1,0 +1,1 @@
+ALTER TABLE `tracks` ADD `wav_url` text;

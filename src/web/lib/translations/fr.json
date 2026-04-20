@@ -1,0 +1,153 @@
+{
+  "header": {
+    "vault": "Vault",
+    "discovery": "Découverte",
+    "pricing": "Tarification",
+    "dashboard": "Tableau de Bord",
+    "signIn": "Se Connecter",
+    "signUp": "S'Inscrire"
+  },
+  "hero": {
+    "subtitle": "Présenté par",
+    "title": "NOVALYX_PACHELBEL_ENGINE™",
+    "description": "La Renaissance Chirurgicale du Chef-d'œuvre de 1706",
+    "tagline": "60 versions élites. Mastérisation chirurgicale. Licence commerciale incluse.",
+    "cta_vault": "EXPLORER LE VAULT (60 VERSIONS)",
+    "cta_discover": "Découvrir Gratuit"
+  },
+  "discovery": {
+    "title": "NOVALYX DISCOVERY AREA",
+    "subtitle": "Explorez la puissance du Pachelbel Engine™ - 10 Master Tracks en accès libre.",
+    "tracklist": "Liste des Pistes",
+    "openFull": "Accéder à la Zone de Découverte Complète",
+    "stats_versions": "60 Versions Élites",
+    "stats_license": "Licence Commerciale Incluse",
+    "stats_mastery": "Mastérisation Chirurgicale"
+  },
+  "novalyxTv": {
+    "title": "NOVALYX TV",
+    "subtitle": "Découvrez les dernières productions et tutoriels du Pachelbel Engine™",
+    "label": "Nos Productions",
+    "prevVideos": "Vidéos précédentes",
+    "nextVideos": "Prochaines vidéos"
+  },
+  "pricing": {
+    "title": "Plans & Licences Commerciales",
+    "description": "Accédez instantanément au Vault de Licences et obtenez vos certificats d'utilisation commerciale. Un catalogue unique, une liberté totale. Annulez en tout temps.",
+    "basic": "Basic",
+    "basicSubtitle": "Usage Personnel",
+    "basicCta": "Commencer Basic",
+    "pro": "Pro",
+    "proSubtitle": "Créateurs & Entreprises",
+    "proCta": "Accéder à Pro",
+    "proLabel": "Le Plus Populaire",
+    "elite": "Elite",
+    "eliteSubtitle": "Agences & Multi-Sites",
+    "eliteCta": "Passer à Elite",
+    "perMonth": "/mois",
+    "features": {
+      "basic": [
+        "25 téléchargements/mois",
+        "15 certificats/mois",
+        "Accès aux versions Beta",
+        "Tirages mensuels standards (licences à vie, équipements audio)",
+        "Accès VIP au Vault Exclusif (pistes rares inédites)"
+      ],
+      "pro": [
+        "100 téléchargements/mois",
+        "50 certificats/mois",
+        "2x plus de chances dans les tirages mensuels",
+        "Early Access aux nouveaux Monstres de Pachelbel",
+        "Accès VIP au Vault Exclusif (pistes rares inédites)"
+      ],
+      "elite": [
+        "Téléchargements ILLIMITÉS",
+        "Certificats ILLIMITÉS",
+        "Demandes de Styles Personnalisés (Priority AI)",
+        "Invitations sessions d'écoute privées",
+        "Droit de vote sur les futurs styles de l'IA",
+        "Accès VIP au Vault Exclusif (pistes rares inédites)"
+      ]
+    },
+    "cercleTitle": "Rejoignez le Cercle Novalyx : Profitez d'avantages VIP et de tirages exclusifs chaque mois.",
+    "cercleCta": "Rejoindre le Cercle Renaissance",
+    "faq": {
+      "q1": "Que se passe-t-il si j'annule?",
+      "a1": "Vos certificats de licence restent valides jusqu'à la fin de votre période de facturation. Après cela, vous conservez les pistes téléchargées mais ne pouvez plus générer de nouveaux certificats.",
+      "q2": "Puis-je améliorer mon plan en cours de cycle?",
+      "a2": "Oui — l'amélioration est au prorata. Vous ne paierez que la différence pour le reste de votre période de facturation.",
+      "q3": "Qu'en est-il des licences à vie?",
+      "a3": "Achetez le Pack Audio 4K sur notre boutique Shopify pour un paiement unique avec une licence commerciale permanente."
+    },
+    "mondInfini": {
+      "label": "L'Option Premium",
+      "title": "Vous cherchez l'Exclusivité Absolue?",
+      "description": "Découvrez MONDE INFINI : L'avant-première magistrale en 4K Ultra-HD.",
+      "cta": "DÉCOUVRIR L'OFFRE ÉLITE (397 $)"
+    }
+  },
+  "vault": {
+    "title": "Le Vault",
+    "description": "Accès complet à 50+ pistes master de haute qualité. Commercial license incluse.",
+    "locked": "Verrouillé",
+    "unlockRequired": "Abonnement requis"
+  },
+  "mondeInfini": {
+    "rarity": "✨ Édition Limitée - Accès Anticipé",
+    "title": "Le Futur de la Renaissance Sonore",
+    "titleBold": "Possédez l'Inédit",
+    "tagline": "Masterpieces audio en 4K. Liberté créative totale. Édition limitée à 500 accès mondiaux.",
+    "cta": "Acquérir le Master Pack",
+    "price": "Acquérir le Master Pack",
+    "paymentSecure": "Paiement sécurisé. Accès instantané. Sans DRM.",
+    "whatYouGet": "Ce Que Vous Recevez",
+    "benefit1": "4K Master File",
+    "benefit1Desc": "Fichier MP4 4K 60fps de 4 minutes. Qualité cinéma. Prêt pour la production professionelle.",
+    "benefit2": "Licence Commerciale",
+    "benefit2Desc": "Droits complets. Utilisez dans les films, publicités, streaming. Pas de restrictions.",
+    "benefit3": "Sans Watermark",
+    "benefit3Desc": "Accès immédiat. Pas de logos de plateforme. Propriété intellectuelle complète.",
+    "showcase": "Production Premium",
+    "multitrack": "25+ pistes audio isolées pour remix complet",
+    "testimonials": "Reconnu par les Meilleurs",
+    "testimonial1": "La qualité master absolue. C'est le nouvel standard.",
+    "testimonial1Author": "Studio La Forge Paris",
+    "testimonial1Role": "Production Cinéma",
+    "testimonial2": "Accès professionnel sans compromis. Exactement ce que nous cherchions.",
+    "testimonial2Author": "Agence Sonic Berlin",
+    "testimonial2Role": "Branding Audio",
+    "testimonial3": "Edition limitée = opportunité rare pour les créateurs sérieux.",
+    "testimonial3Author": "Collective Monaco",
+    "testimonial3Role": "Production Musicale",
+    "faq": "Questions Fréquentes",
+    "faqQ1": "Comment accéder après l'achat?",
+    "faqA1": "Accès instantané via email de confirmation. Téléchargement direct du fichier 4K + tous les fichiers master en ZIP sécurisé.",
+    "faqQ2": "Puis-je utiliser cela commercialement?",
+    "faqA2": "Oui, licence commerciale complète incluse. Films, publicités, streaming, produits dérivés - tout est autorisé.",
+    "faqQ3": "Quelles sont les spécifications techniques?",
+    "faqA3": "4K (3840×2160) @ 60fps, codec H.264, fichier MP4. + 25 pistes audio 32-bit / 192 kHz en WAV.",
+    "faqQ4": "Que se passe-t-il après 500 accès?",
+    "faqA4": "Edition limitée. Après 500 ventes, accès fermé. Votre achat reste personnel et révocable jamais.",
+    "faqQ5": "Y a-t-il une période d'essai?",
+    "faqA5": "Non, accès instantané à l'achat. Mais vous avez une garantie 30 jours satisfait ou remboursé.",
+    "faqQ6": "Quelle est votre politique de remboursement?",
+    "faqA6": "30 jours satisfait ou remboursé, sans questions posées.",
+    "finalCta": "Accès Limité à 500",
+    "finalCtaText": "Rejoignez les créateurs visionnaires qui possèdent déjà cet accès. Les places se remplissent rapidement.",
+    "footer": "© 2026 Canon Master Series. Tous droits réservés."
+  },
+  "common": {
+    "download": "Télécharger",
+    "play": "Lecture",
+    "pause": "Pause",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "buy": "Acheter",
+    "subscribe": "S'Abonner",
+    "shopCta": "Boutique de Singles",
+    "currentPlan": "Plan Actuel",
+    "license": "Licence",
+    "commercialUse": "Usage Commercial",
+    "masterQuality": "Qualité Master"
+  }
+}
